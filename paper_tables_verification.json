@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "review_type": "same-agent independent Counter, scalar-loop, and FlopCounterMode audit",
+  "original_notebook_sha256_unchanged": null,
+  "unique_paper_rows_checked": 15,
+  "test_decisions_checked": 20385,
+  "max_metric_abs_error": 1.1102230246251565e-16,
+  "max_weight_abs_error": 1.1102230246251565e-16,
+  "max_flop_abs_error": 0,
+  "tolerance": 1e-12
+}

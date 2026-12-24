@@ -1,0 +1,20 @@
+table,model_or_fusion,repro_acc_pct,repro_prec_pct,repro_rec_pct,repro_f1_pct,paper_f1_pct,delta_f1_pp
+Table 1,Ankle,74.61,62.79,64.38,61.92,65.55,-3.63
+Table 1,Ankle-balanced,79.99,83.60,82.66,82.57,77.13,+5.44
+Table 1,Wrist,75.50,66.00,66.11,65.10,62.99,+2.11
+Table 1,Wrist-balanced,78.00,77.96,79.41,77.83,73.51,+4.32
+Table 1,Chest,59.23,45.32,49.69,45.91,50.96,-5.05
+Table 1,Chest-balanced,62.18,60.04,63.38,60.10,54.59,+5.51
+Table 3,PWMF-all,89.26,89.76,87.13,86.75,83.39,+3.36
+Table 3,PWMF-all-not-b,87.05,82.01,75.48,75.52,76.00,-0.48
+Table 3,PWMF-all-b,89.26,89.84,87.71,87.51,82.38,+5.13
+Table 3,PWMF-2a-2w,93.89,95.12,94.60,94.74,93.08,+1.66
+Table 7,PWMF-2a-2w,93.89,95.12,94.60,94.74,93.08,+1.66
+Table 7,PWMF-ResMiniNet-a-w-b,89.99,90.22,90.82,90.11,90.18,-0.07
+Table 8,PWMF-ResMiniNet-a-w-b,89.99,90.22,90.82,90.11,90.18,-0.07
+Table 8,RWMF-ResMiniNet-a-w-b,89.92,90.37,90.96,90.20,89.53,+0.67
+Table 8,FWMF-ResMiniNet-a-w-b,89.85,90.23,90.84,90.09,89.46,+0.63
+Table 5,Ankle-base-b,79.99,83.60,82.66,82.57,77.13,+5.44
+Table 5,Ankle-ResMiniNet-b,74.03,74.89,76.72,74.80,75.85,-1.05
+Table 6,Wrist-base-b,78.00,77.96,79.41,77.83,73.51,+4.32
+Table 6,Wrist-ResMiniNet-b,76.67,75.71,76.94,75.54,71.28,+4.26

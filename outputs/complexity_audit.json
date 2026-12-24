@@ -1,0 +1,697 @@
+{
+  "models": {
+    "SimpleCNNResidual": {
+      "parameters": 125056,
+      "resolutions": {
+        "64x64": {
+          "flop_counter_mode_flops": 151498752,
+          "analytical_macs": 75749376,
+          "analytical_flops_2x": 151498752,
+          "exact_match": true,
+          "layers": [
+            {
+              "layer": "conv1",
+              "type": "Conv2d",
+              "out_shape": [
+                16,
+                62,
+                62
+              ],
+              "params": 3216,
+              "macs": 12300800,
+              "flops_2x": 24601600
+            },
+            {
+              "layer": "res1.conv1",
+              "type": "Conv2d",
+              "out_shape": [
+                16,
+                62,
+                62
+              ],
+              "params": 2320,
+              "macs": 8856576,
+              "flops_2x": 17713152
+            },
+            {
+              "layer": "res1.conv2",
+              "type": "Conv2d",
+              "out_shape": [
+                16,
+                62,
+                62
+              ],
+              "params": 2320,
+              "macs": 8856576,
+              "flops_2x": 17713152
+            },
+            {
+              "layer": "conv2",
+              "type": "Conv2d",
+              "out_shape": [
+                32,
+                31,
+                31
+              ],
+              "params": 4640,
+              "macs": 4428288,
+              "flops_2x": 8856576
+            },
+            {
+              "layer": "res3.conv1",
+              "type": "Conv2d",
+              "out_shape": [
+                32,
+                31,
+                31
+              ],
+              "params": 9248,
+              "macs": 8856576,
+              "flops_2x": 17713152
+            },
+            {
+              "layer": "res3.conv2",
+              "type": "Conv2d",
+              "out_shape": [
+                32,
+                31,
+                31
+              ],
+              "params": 9248,
+              "macs": 8856576,
+              "flops_2x": 17713152
+            },
+            {
+              "layer": "conv3",
+              "type": "Conv2d",
+              "out_shape": [
+                64,
+                16,
+                16
+              ],
+              "params": 18496,
+              "macs": 4718592,
+              "flops_2x": 9437184
+            },
+            {
+              "layer": "res5.conv1",
+              "type": "Conv2d",
+              "out_shape": [
+                64,
+                16,
+                16
+              ],
+              "params": 36928,
+              "macs": 9437184,
+              "flops_2x": 18874368
+            },
+            {
+              "layer": "res5.conv2",
+              "type": "Conv2d",
+              "out_shape": [
+                64,
+                16,
+                16
+              ],
+              "params": 36928,
+              "macs": 9437184,
+              "flops_2x": 18874368
+            },
+            {
+              "layer": "fc",
+              "type": "Linear",
+              "out_shape": [
+                16
+              ],
+              "params": 1040,
+              "macs": 1024,
+              "flops_2x": 2048
+            }
+          ]
+        },
+        "32x32": {
+          "flop_counter_mode_flops": 36220928,
+          "analytical_macs": 18110464,
+          "analytical_flops_2x": 36220928,
+          "exact_match": true,
+          "layers": [
+            {
+              "layer": "conv1",
+              "type": "Conv2d",
+              "out_shape": [
+                16,
+                30,
+                30
+              ],
+              "params": 3216,
+              "macs": 2880000,
+              "flops_2x": 5760000
+            },
+            {
+              "layer": "res1.conv1",
+              "type": "Conv2d",
+              "out_shape": [
+                16,
+                30,
+                30
+              ],
+              "params": 2320,
+              "macs": 2073600,
+              "flops_2x": 4147200
+            },
+            {
+              "layer": "res1.conv2",
+              "type": "Conv2d",
+              "out_shape": [
+                16,
+                30,
+                30
+              ],
+              "params": 2320,
+              "macs": 2073600,
+              "flops_2x": 4147200
+            },
+            {
+              "layer": "conv2",
+              "type": "Conv2d",
+              "out_shape": [
+                32,
+                15,
+                15
+              ],
+              "params": 4640,
+              "macs": 1036800,
+              "flops_2x": 2073600
+            },
+            {
+              "layer": "res3.conv1",
+              "type": "Conv2d",
+              "out_shape": [
+                32,
+                15,
+                15
+              ],
+              "params": 9248,
+              "macs": 2073600,
+              "flops_2x": 4147200
+            },
+            {
+              "layer": "res3.conv2",
+              "type": "Conv2d",
+              "out_shape": [
+                32,
+                15,
+                15
+              ],
+              "params": 9248,
+              "macs": 2073600,
+              "flops_2x": 4147200
+            },
+            {
+              "layer": "conv3",
+              "type": "Conv2d",
+              "out_shape": [
+                64,
+                8,
+                8
+              ],
+              "params": 18496,
+              "macs": 1179648,
+              "flops_2x": 2359296
+            },
+            {
+              "layer": "res5.conv1",
+              "type": "Conv2d",
+              "out_shape": [
+                64,
+                8,
+                8
+              ],
+              "params": 36928,
+              "macs": 2359296,
+              "flops_2x": 4718592
+            },
+            {
+              "layer": "res5.conv2",
+              "type": "Conv2d",
+              "out_shape": [
+                64,
+                8,
+                8
+              ],
+              "params": 36928,
+              "macs": 2359296,
+              "flops_2x": 4718592
+            },
+            {
+              "layer": "fc",
+              "type": "Linear",
+              "out_shape": [
+                16
+              ],
+              "params": 1040,
+              "macs": 1024,
+              "flops_2x": 2048
+            }
+          ]
+        },
+        "16x16": {
+          "flop_counter_mode_flops": 8269824,
+          "analytical_macs": 4134912,
+          "analytical_flops_2x": 8269824,
+          "exact_match": true,
+          "layers": [
+            {
+              "layer": "conv1",
+              "type": "Conv2d",
+              "out_shape": [
+                16,
+                14,
+                14
+              ],
+              "params": 3216,
+              "macs": 627200,
+              "flops_2x": 1254400
+            },
+            {
+              "layer": "res1.conv1",
+              "type": "Conv2d",
+              "out_shape": [
+                16,
+                14,
+                14
+              ],
+              "params": 2320,
+              "macs": 451584,
+              "flops_2x": 903168
+            },
+            {
+              "layer": "res1.conv2",
+              "type": "Conv2d",
+              "out_shape": [
+                16,
+                14,
+                14
+              ],
+              "params": 2320,
+              "macs": 451584,
+              "flops_2x": 903168
+            },
+            {
+              "layer": "conv2",
+              "type": "Conv2d",
+              "out_shape": [
+                32,
+                7,
+                7
+              ],
+              "params": 4640,
+              "macs": 225792,
+              "flops_2x": 451584
+            },
+            {
+              "layer": "res3.conv1",
+              "type": "Conv2d",
+              "out_shape": [
+                32,
+                7,
+                7
+              ],
+              "params": 9248,
+              "macs": 451584,
+              "flops_2x": 903168
+            },
+            {
+              "layer": "res3.conv2",
+              "type": "Conv2d",
+              "out_shape": [
+                32,
+                7,
+                7
+              ],
+              "params": 9248,
+              "macs": 451584,
+              "flops_2x": 903168
+            },
+            {
+              "layer": "conv3",
+              "type": "Conv2d",
+              "out_shape": [
+                64,
+                4,
+                4
+              ],
+              "params": 18496,
+              "macs": 294912,
+              "flops_2x": 589824
+            },
+            {
+              "layer": "res5.conv1",
+              "type": "Conv2d",
+              "out_shape": [
+                64,
+                4,
+                4
+              ],
+              "params": 36928,
+              "macs": 589824,
+              "flops_2x": 1179648
+            },
+            {
+              "layer": "res5.conv2",
+              "type": "Conv2d",
+              "out_shape": [
+                64,
+                4,
+                4
+              ],
+              "params": 36928,
+              "macs": 589824,
+              "flops_2x": 1179648
+            },
+            {
+              "layer": "fc",
+              "type": "Linear",
+              "out_shape": [
+                16
+              ],
+              "params": 1040,
+              "macs": 1024,
+              "flops_2x": 2048
+            }
+          ]
+        }
+      }
+    },
+    "ResMiniNet": {
+      "parameters": 30416,
+      "resolutions": {
+        "64x64": {
+          "flop_counter_mode_flops": 59246592,
+          "analytical_macs": 29623296,
+          "analytical_flops_2x": 59246592,
+          "exact_match": true,
+          "layers": [
+            {
+              "layer": "block1.conv",
+              "type": "Conv2d",
+              "out_shape": [
+                16,
+                32,
+                32
+              ],
+              "params": 3216,
+              "macs": 3276800,
+              "flops_2x": 6553600
+            },
+            {
+              "layer": "block1.proj",
+              "type": "Conv2d",
+              "out_shape": [
+                16,
+                32,
+                32
+              ],
+              "params": 144,
+              "macs": 131072,
+              "flops_2x": 262144
+            },
+            {
+              "layer": "block2.conv",
+              "type": "Conv2d",
+              "out_shape": [
+                32,
+                32,
+                32
+              ],
+              "params": 4640,
+              "macs": 4718592,
+              "flops_2x": 9437184
+            },
+            {
+              "layer": "block2.proj",
+              "type": "Conv2d",
+              "out_shape": [
+                32,
+                32,
+                32
+              ],
+              "params": 544,
+              "macs": 524288,
+              "flops_2x": 1048576
+            },
+            {
+              "layer": "block3.conv",
+              "type": "Conv2d",
+              "out_shape": [
+                64,
+                32,
+                32
+              ],
+              "params": 18496,
+              "macs": 18874368,
+              "flops_2x": 37748736
+            },
+            {
+              "layer": "block3.proj",
+              "type": "Conv2d",
+              "out_shape": [
+                64,
+                32,
+                32
+              ],
+              "params": 2112,
+              "macs": 2097152,
+              "flops_2x": 4194304
+            },
+            {
+              "layer": "fc",
+              "type": "Linear",
+              "out_shape": [
+                16
+              ],
+              "params": 1040,
+              "macs": 1024,
+              "flops_2x": 2048
+            }
+          ]
+        },
+        "32x32": {
+          "flop_counter_mode_flops": 14813184,
+          "analytical_macs": 7406592,
+          "analytical_flops_2x": 14813184,
+          "exact_match": true,
+          "layers": [
+            {
+              "layer": "block1.conv",
+              "type": "Conv2d",
+              "out_shape": [
+                16,
+                16,
+                16
+              ],
+              "params": 3216,
+              "macs": 819200,
+              "flops_2x": 1638400
+            },
+            {
+              "layer": "block1.proj",
+              "type": "Conv2d",
+              "out_shape": [
+                16,
+                16,
+                16
+              ],
+              "params": 144,
+              "macs": 32768,
+              "flops_2x": 65536
+            },
+            {
+              "layer": "block2.conv",
+              "type": "Conv2d",
+              "out_shape": [
+                32,
+                16,
+                16
+              ],
+              "params": 4640,
+              "macs": 1179648,
+              "flops_2x": 2359296
+            },
+            {
+              "layer": "block2.proj",
+              "type": "Conv2d",
+              "out_shape": [
+                32,
+                16,
+                16
+              ],
+              "params": 544,
+              "macs": 131072,
+              "flops_2x": 262144
+            },
+            {
+              "layer": "block3.conv",
+              "type": "Conv2d",
+              "out_shape": [
+                64,
+                16,
+                16
+              ],
+              "params": 18496,
+              "macs": 4718592,
+              "flops_2x": 9437184
+            },
+            {
+              "layer": "block3.proj",
+              "type": "Conv2d",
+              "out_shape": [
+                64,
+                16,
+                16
+              ],
+              "params": 2112,
+              "macs": 524288,
+              "flops_2x": 1048576
+            },
+            {
+              "layer": "fc",
+              "type": "Linear",
+              "out_shape": [
+                16
+              ],
+              "params": 1040,
+              "macs": 1024,
+              "flops_2x": 2048
+            }
+          ]
+        },
+        "16x16": {
+          "flop_counter_mode_flops": 3704832,
+          "analytical_macs": 1852416,
+          "analytical_flops_2x": 3704832,
+          "exact_match": true,
+          "layers": [
+            {
+              "layer": "block1.conv",
+              "type": "Conv2d",
+              "out_shape": [
+                16,
+                8,
+                8
+              ],
+              "params": 3216,
+              "macs": 204800,
+              "flops_2x": 409600
+            },
+            {
+              "layer": "block1.proj",
+              "type": "Conv2d",
+              "out_shape": [
+                16,
+                8,
+                8
+              ],
+              "params": 144,
+              "macs": 8192,
+              "flops_2x": 16384
+            },
+            {
+              "layer": "block2.conv",
+              "type": "Conv2d",
+              "out_shape": [
+                32,
+                8,
+                8
+              ],
+              "params": 4640,
+              "macs": 294912,
+              "flops_2x": 589824
+            },
+            {
+              "layer": "block2.proj",
+              "type": "Conv2d",
+              "out_shape": [
+                32,
+                8,
+                8
+              ],
+              "params": 544,
+              "macs": 32768,
+              "flops_2x": 65536
+            },
+            {
+              "layer": "block3.conv",
+              "type": "Conv2d",
+              "out_shape": [
+                64,
+                8,
+                8
+              ],
+              "params": 18496,
+              "macs": 1179648,
+              "flops_2x": 2359296
+            },
+            {
+              "layer": "block3.proj",
+              "type": "Conv2d",
+              "out_shape": [
+                64,
+                8,
+                8
+              ],
+              "params": 2112,
+              "macs": 131072,
+              "flops_2x": 262144
+            },
+            {
+              "layer": "fc",
+              "type": "Linear",
+              "out_shape": [
+                16
+              ],
+              "params": 1040,
+              "macs": 1024,
+              "flops_2x": 2048
+            }
+          ]
+        }
+      }
+    }
+  },
+  "paper_printed_reference": {
+    "source": "Sakka et al., IEEE Access 13, 209534-209555 (2025), Tables 5, 6, 12",
+    "Ankle-base-b": {
+      "params": 125056,
+      "printed_flops_M": 8.131,
+      "f1_macro_pct": 77.13
+    },
+    "Ankle-ResMiniNet-b": {
+      "params": 30416,
+      "printed_flops_M": 3.769,
+      "f1_macro_pct": 75.85
+    },
+    "Wrist-base-b": {
+      "params": 125056,
+      "printed_flops_M": 8.131,
+      "f1_macro_pct": 73.51
+    },
+    "Wrist-ResMiniNet-b": {
+      "params": 30416,
+      "printed_flops_M": 3.769,
+      "f1_macro_pct": 71.28
+    },
+    "PWMF-ResMiniNet-a-w-b": {
+      "params": 60832,
+      "printed_flops_M": 3.769,
+      "f1_macro_pct": 90.18,
+      "prec_macro_pct": 90.57,
+      "rec_macro_pct": 90.42
+    }
+  },
+  "discrepancy_proof": "On the paper's actual 8x64x64 input (Section V-E, p. 209545: 'downsampling from 64x64 to 32x32'), ResMiniNet Block 1 Conv2d(8->16, k=5, s=2, p=2) alone computes 32*32*16*(8*25) = 3,276,800 MACs = 6.554M FLOPs (2xMACs), exceeding the printed 3.769M before Blocks 2 and 3 run. At 8x16x16 input, FlopCounterMode yields 8.270M FLOPs for SimpleCNNResidual and 3.705M FLOPs for ResMiniNet (3.768M with pre-interpolation 1x1 proj + BN), closely matching Tables 5-6.",
+  "reduction_64x64": {
+    "parameter_reduction_pct": 75.67809621289663,
+    "flops_reduction_pct": 60.89301646524454
+  }
+}
